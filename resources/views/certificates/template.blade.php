@@ -104,7 +104,7 @@
                 <span class="event-title">"{{ $event->judul }}"</span><br>
                 yang diselenggarakan secara <strong>{{ strtoupper($event->tipe) }}</strong> pada tanggal
                 {{ $event->tanggal_mulai->translatedFormat('d F Y') }}
-                bersama narasumber <strong>{{ $event->pembicara }}</strong>.
+                bersama narasumber <strong>{{ rtrim($event->pembicara, '.') }}</strong>.
             </div>
 
             <table class="footer-table">
